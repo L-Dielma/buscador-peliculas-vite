@@ -18,7 +18,7 @@ const buscarPeliculas = async (busqueda) => {
 
   try {
     const respuesta = await fetch(
-      `http://www.omdbapi.com/?s=${busqueda}&apikey=${import.meta.env.VITE_OMDB_API_KEY}`
+      `https://www.omdbapi.com/?s=${busqueda}&apikey=${import.meta.env.VITE_OMDB_API_KEY}`
     );
 
     const data = await respuesta.json();
